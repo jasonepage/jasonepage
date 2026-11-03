@@ -6,15 +6,15 @@ Stuff I've made: [Seal](https://sealmessenger.com/) · [Wick](https://guesswick.
 <table>
   <tr>
     <td><a href="https://sealmessenger.com/"><img src="https://jasonepage.github.io/img/seal/search.webp?v=2" alt="Seal" width="400"></a></td>
-    <td><a href="https://guesswick.com"><img src="https://jasonepage.github.io/img/wick/search-v2.webp" alt="Wick" width="400"></a></td>
+    <td><a href="https://guesswick.com"><img src="https://jasonepage.github.io/img/wick/search-v3.webp" alt="Wick" width="400"></a></td>
   </tr>
   <tr>
     <td><a href="https://nanitch.com"><img src="https://jasonepage.github.io/img/nanitch/search.webp?v=2" alt="Nanitch" width="400"></a></td>
-    <td><a href="https://getpawl.com"><img src="https://jasonepage.github.io/img/pawl/search.webp?v=2" alt="Pawl" width="400"></a></td>
+    <td><a href="https://getpawl.com"><img src="https://jasonepage.github.io/img/pawl/search-v2.webp" alt="Pawl" width="400"></a></td>
   </tr>
   <tr>
     <td><a href="https://makmak.app/"><img src="https://jasonepage.github.io/img/makmak/search.webp?v=2" alt="MakMak" width="400"></a></td>
-    <td><a href="https://progressivegin.com/"><img src="https://jasonepage.github.io/img/progressivegin/search-v2.webp" alt="Progressive Gin" width="400"></a></td>
+    <td><a href="https://progressivegin.com/"><img src="https://jasonepage.github.io/img/progressivegin/search-v3.webp" alt="Progressive Gin" width="400"></a></td>
   </tr>
   <tr>
     <td><a href="https://stargazer-web-api.onrender.com/"><img src="https://jasonepage.github.io/img/stargazer/search.webp?v=2" alt="Stargazer" width="400"></a></td>
