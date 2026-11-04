@@ -1,7 +1,7 @@
 ## :sparkles: About
 Hi! I'm Jason, a CS undergrad at the University of Oregon. 
 
-Stuff I've made: [Seal](https://sealmessenger.com/) · [Wick](https://guesswick.com) · [Nanitch](https://nanitch.com) · [Pawl](https://getpawl.com) · [MakMak](https://makmak.app/) · [Progressive Gin](https://progressivegin.com/) · [Stargazer](https://stargazer-web-api.onrender.com/) · [Birthed](https://birthed.app) · [Illahee](https://illahee.app) · [Foolproof](https://foolproofdata.com)
+Stuff I've made: [Seal](https://sealmessenger.com/) · [Wick](https://guesswick.com) · [Nanitch](https://nanitch.com) · [Pawl](https://getpawl.com) · [MakMak](https://makmak.app/) · [Progressive Gin](https://progressivegin.com/) · [Sokobop](https://stargazer-web-api.onrender.com/) · [Birthed](https://birthed.app) · [Illahee](https://illahee.app) · [Foolproof](https://foolproofdata.com)
 
 <table>
   <tr>
@@ -17,7 +17,7 @@ Stuff I've made: [Seal](https://sealmessenger.com/) · [Wick](https://guesswick.
     <td><a href="https://progressivegin.com/"><img src="https://jasonepage.github.io/img/progressivegin/search-v3.webp" alt="Progressive Gin" width="400"></a></td>
   </tr>
   <tr>
-    <td><a href="https://stargazer-web-api.onrender.com/"><img src="https://jasonepage.github.io/img/stargazer/search.webp?v=2" alt="Stargazer" width="400"></a></td>
+    <td><a href="https://stargazer-web-api.onrender.com/"><img src="https://jasonepage.github.io/img/stargazer/search.webp?v=3" alt="Sokobop" width="400"></a></td>
     <td><a href="https://birthed.app"><img src="https://jasonepage.github.io/img/birthed/search.webp?v=2" alt="Birthed" width="400"></a></td>
   </tr>
 </table>
