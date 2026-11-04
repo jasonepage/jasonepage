@@ -5,7 +5,7 @@ Stuff I've made: [Seal](https://sealmessenger.com/) · [Wick](https://guesswick.
 
 <table>
   <tr>
-    <td><a href="https://sealmessenger.com/"><img src="https://jasonepage.github.io/img/seal/search.webp?v=2" alt="Seal" width="400"></a></td>
+    <td><a href="https://sealmessenger.com/"><img src="https://jasonepage.github.io/img/seal/search-v2.webp" alt="Seal" width="400"></a></td>
     <td><a href="https://guesswick.com"><img src="https://jasonepage.github.io/img/wick/search-v3.webp" alt="Wick" width="400"></a></td>
   </tr>
   <tr>
