@@ -9,7 +9,7 @@ Stuff I've made: [Seal](https://sealmessenger.com/) · [Wick](https://guesswick.
     <td><a href="https://guesswick.com"><img src="https://jasonepage.github.io/img/wick/search-v3.webp" alt="Wick" width="400"></a></td>
   </tr>
   <tr>
-    <td><a href="https://nanitch.com"><img src="https://jasonepage.github.io/img/nanitch/search.webp?v=2" alt="Nanitch" width="400"></a></td>
+    <td><a href="https://nanitch.com"><img src="https://jasonepage.github.io/img/nanitch/search-v3.webp" alt="Nanitch" width="400"></a></td>
     <td><a href="https://getpawl.com"><img src="https://jasonepage.github.io/img/pawl/search-v2.webp" alt="Pawl" width="400"></a></td>
   </tr>
   <tr>
